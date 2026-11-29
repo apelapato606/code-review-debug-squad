@@ -3,15 +3,15 @@ from pathlib import Path
 import os
 
 import streamlit as st
-from dotenv import load_dotenv
 
 from agents.groq_client import GroqAssistant
 from agents.squad import ReviewSquad
+from config import load_config
 from rag.code_index import CodeIndex
 
-load_dotenv()
-api_key = os.getenv("GROQ_API_KEY", "")
-model = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
+config = load_config()
+api_key = config.groq_api_key
+model = config.groq_model
 
 st.set_page_config(page_title="Code Review & Debug Squad", page_icon="🛠️", layout="wide")
 

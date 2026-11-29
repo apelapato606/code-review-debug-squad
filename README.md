@@ -9,6 +9,10 @@ A local Streamlit application that coordinates four Groq-powered agents:
 
 Optional project context is indexed in a local **ChromaDB** collection. Embeddings use a HuggingFace Sentence Transformers model and are computed on your machine. Only the reviewed source and retrieved context are sent to Groq for generation.
 
+Link for Live Website: https://code-review-debug-squad-z62tbzyt5ixb3fangzr3we.streamlit.app/
+
+
+
 ## Requirements
 
 - Python 3.9 or newer

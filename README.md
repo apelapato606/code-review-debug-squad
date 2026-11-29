@@ -11,8 +11,9 @@ Optional project context is indexed in a local **ChromaDB** collection. Embeddin
 
 Link for Live Website: https://code-review-debug-squad-z62tbzyt5ixb3fangzr3we.streamlit.app/
 
-
-
+Interface
+<img width="1401" height="792" alt="Screenshot 2026-11-29 at 10 35 10 PM" src="https://github.com/user-attachments/assets/b3061c69-1268-4b17-88ce-0d5c64acc0de" />
+<img width="1408" height="797" alt="Screenshot 2026-11-29 at 10 35 27 PM" src="https://github.com/user-attachments/assets/3fb08a4c-5cb1-4e1a-bac2-106cd083fee1" />
 ## Requirements
 
 - Python 3.9 or newer
